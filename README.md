@@ -1,6 +1,7 @@
 # 💫 About Me:
 Software Engineer with 5+ years of end-to-end experience designing, building, and shipping scalable systems across the<br>full stack from Python backend APIs and cloud infrastructure to frontend integration and automated testing. Proven ability<br>to own features from architecture to production, collaborate across disciplines, and deliver measurable performance<br>improvements in complex distributed environments. Open-source Technical Steering Committee member (Magma Core /<br>Linux Foundation). Holds AI Certificate from the University of Toronto and Data Science Honours from Sheridan College.
 
+![](https://green-wall.leoku.dev/api/og/share/mickymkumar)
 
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/mickykofficial) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/mickymkumar) 
